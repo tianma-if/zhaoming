@@ -1,23 +1,17 @@
 <p align="center">
   <a href="https://www.zhaoming.app">
-    <img src="../hero-zh.png" alt="照命 (Zhaoming) — 传统命理，现代界面" width="100%" />
+    <img src="./docs/hero-zh.png" alt="照命 (Zhaoming) — 传统命理，现代界面" width="100%" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://www.zhaoming.app"><img src="https://img.shields.io/badge/在线体验-zhaoming.app-black" alt="在线体验" /></a>
-  <a href="../../LICENSE"><img src="https://img.shields.io/badge/License-AGPL_3.0-blue.svg" alt="License" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-AGPL_3.0-blue.svg" alt="License" /></a>
 </p>
 
 <p align="center">
-  <a href="../../README.md">English</a> ·
-  <strong>简体中文</strong> ·
-  <a href="./README.zh-TW.md">繁體中文</a> ·
-  <a href="./README.ja.md">日本語</a> ·
-  <a href="./README.ko.md">한국어</a> ·
-  <a href="./README.es.md">Español</a> ·
-  <a href="./README.fr.md">Français</a> ·
-  <a href="./README.de.md">Deutsch</a>
+  <a href="./README.md">English</a> ·
+  <strong>简体中文</strong>
 </p>
 
 `照命` 是一个**纯开源、无广告**的现代化 AI 传统命理排盘与分析系统。
@@ -43,31 +37,31 @@
 
 ### 紫微斗数
 
-![紫微斗数 4×4 中空环形星盘](../screenshots/ziwei-chart.png)
+![紫微斗数 4×4 中空环形星盘](./docs/screenshots/ziwei-chart.png)
 
 ### 八字排盘与 AI 解读
 
 | 四柱排盘与五行雷达图 | AI 流式深度解盘报告 |
 | :---: | :---: |
-| ![八字排盘与五行雷达图](../screenshots/bazi-chart.png) | ![AI 流式解读报告](../screenshots/bazi-ai.png) |
+| ![八字排盘与五行雷达图](./docs/screenshots/bazi-chart.png) | ![AI 流式解读报告](./docs/screenshots/bazi-ai.png) |
 
 ### 三式排盘（奇门遁甲 · 太乙神数 · 大六壬）
 
 | 奇门遁甲 · 九宫盘面 | 太乙神数 · 外十六宫 / 内九宫组合盘面 |
 | :---: | :---: |
-| ![奇门遁甲九宫盘面](../screenshots/qimen-chart.png) | ![太乙神数组合盘面](../screenshots/taiyi-chart.png) |
+| ![奇门遁甲九宫盘面](./docs/screenshots/qimen-chart.png) | ![太乙神数组合盘面](./docs/screenshots/taiyi-chart.png) |
 
-![大六壬十二地支与四课三传](../screenshots/liuren-chart.png)
+![大六壬十二地支与四课三传](./docs/screenshots/liuren-chart.png)
 
 ### 六爻占卜与梅花易数
 
 | 六爻占卜 · 本卦 / 变卦与动爻解析 | 梅花易数 · 本互变卦与体用生克 |
 | :---: | :---: |
-| ![六爻解卦结果](../screenshots/liuyao-chart.png) | ![梅花易数解卦结果](../screenshots/meihua-chart.png) |
+| ![六爻解卦结果](./docs/screenshots/liuyao-chart.png) | ![梅花易数解卦结果](./docs/screenshots/meihua-chart.png) |
 
 ### 袁天罡称骨算命
 
-![袁天罡称骨结果](../screenshots/chenggu-chart.png)
+![袁天罡称骨结果](./docs/screenshots/chenggu-chart.png)
 
 ## 开发者指南
 
@@ -98,7 +92,7 @@
    ```
 3. **初始化数据库**：
    - 执行 `bunx better-auth migrate` 生成/迁移认证表（如使用 Neon Auth 托管则在后台开启）。
-   - 按文件名编号顺序执行 [db/migrations/](../../db/migrations/) 下的 SQL 脚本。
+   - 按文件名编号顺序执行 [db/migrations/](./db/migrations/) 下的 SQL 脚本。
 4. **启动服务**：
    ```bash
    bun run dev

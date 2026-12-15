@@ -11,13 +11,7 @@
 
 <p align="center">
   <strong>English</strong> ·
-  <a href="./docs/i18n/README.zh-CN.md">简体中文</a> ·
-  <a href="./docs/i18n/README.zh-TW.md">繁體中文</a> ·
-  <a href="./docs/i18n/README.ja.md">日本語</a> ·
-  <a href="./docs/i18n/README.ko.md">한국어</a> ·
-  <a href="./docs/i18n/README.es.md">Español</a> ·
-  <a href="./docs/i18n/README.fr.md">Français</a> ·
-  <a href="./docs/i18n/README.de.md">Deutsch</a>
+  <a href="./README.zh-CN.md">简体中文</a>
 </p>
 
 `Zhaoming` is a **fully open-source, ad-free** modern AI workbench for traditional Chinese metaphysics charting and analysis.
