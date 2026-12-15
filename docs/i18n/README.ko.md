@@ -1,21 +1,30 @@
-# 조명 (照命 · Zhaoming)
+<p align="center">
+  <a href="https://www.zhaoming.app">
+    <img src="../hero.png" alt="조명 (照命 · Zhaoming) — Traditional Cosmology, Modern Interface" width="100%" />
+  </a>
+</p>
 
-[![온라인 체험](https://img.shields.io/badge/온라인_체험-zhaoming.app-black)](https://www.zhaoming.app)
-[![License](https://img.shields.io/badge/License-AGPL_3.0-blue.svg)](../../LICENSE)
+<p align="center">
+  <a href="https://www.zhaoming.app"><img src="https://img.shields.io/badge/온라인_체험-zhaoming.app-black" alt="온라인 체험" /></a>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/License-AGPL_3.0-blue.svg" alt="License" /></a>
+</p>
 
-[English](../../README.md) · [简体中文](./README.zh-CN.md) · [繁體中文](./README.zh-TW.md) · [日本語](./README.ja.md) · **한국어** · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md)
+<p align="center">
+  <a href="../../README.md">English</a> ·
+  <a href="./README.zh-CN.md">简体中文</a> ·
+  <a href="./README.zh-TW.md">繁體中文</a> ·
+  <a href="./README.ja.md">日本語</a> ·
+  <strong>한국어</strong> ·
+  <a href="./README.es.md">Español</a> ·
+  <a href="./README.fr.md">Français</a> ·
+  <a href="./README.de.md">Deutsch</a>
+</p>
 
 `조명(照命)`은 **완전 오픈소스·무광고** 현대적 AI 동양 명리·점술 분석 워크스페이스입니다.
 
 광고로 가득하고 복잡하며 미신적인 기존 운세 사이트에서 벗어나, **절제된 시각 언어, 체계적인 명반 계산, 그리고 최신 대형 언어 모델**을 결합한 깔끔한 디지털 명리 워크스페이스를 제공합니다.
 
 온라인 체험: **[https://www.zhaoming.app](https://www.zhaoming.app)**
-
-<p align="center">
-  <a href="https://www.zhaoming.app">
-    <img src="../screenshots/ziwei-chart.png" alt="자미두수 4×4 중공 환형 명반 스크린샷" width="100%" />
-  </a>
-</p>
 
 ## 지원 명리 및 점술 체계
 
@@ -31,6 +40,10 @@
 ## 실제 분석 결과 화면
 
 아래 이미지는 모두 [zhaoming.app](https://www.zhaoming.app) 실제 서비스 화면입니다. 이미지를 클릭하면 원본 해상도로 볼 수 있습니다.
+
+### 자미두수 (紫微斗數)
+
+![자미두수 4×4 중공 환형 명반](../screenshots/ziwei-chart.png)
 
 ### 사주팔자 명반 및 AI 해석
 

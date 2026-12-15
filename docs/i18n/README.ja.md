@@ -1,21 +1,30 @@
-# 照命 (Zhaoming)
+<p align="center">
+  <a href="https://www.zhaoming.app">
+    <img src="../hero.png" alt="照命 (Zhaoming) — Traditional Cosmology, Modern Interface" width="100%" />
+  </a>
+</p>
 
-[![オンライン体験](https://img.shields.io/badge/オンライン体験-zhaoming.app-black)](https://www.zhaoming.app)
-[![License](https://img.shields.io/badge/License-AGPL_3.0-blue.svg)](../../LICENSE)
+<p align="center">
+  <a href="https://www.zhaoming.app"><img src="https://img.shields.io/badge/オンライン体験-zhaoming.app-black" alt="オンライン体験" /></a>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/License-AGPL_3.0-blue.svg" alt="License" /></a>
+</p>
 
-[English](../../README.md) · [简体中文](./README.zh-CN.md) · [繁體中文](./README.zh-TW.md) · **日本語** · [한국어](./README.ko.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md)
+<p align="center">
+  <a href="../../README.md">English</a> ·
+  <a href="./README.zh-CN.md">简体中文</a> ·
+  <a href="./README.zh-TW.md">繁體中文</a> ·
+  <strong>日本語</strong> ·
+  <a href="./README.ko.md">한국어</a> ·
+  <a href="./README.es.md">Español</a> ·
+  <a href="./README.fr.md">Français</a> ·
+  <a href="./README.de.md">Deutsch</a>
+</p>
 
 `照命` は、**完全オープンソース・広告なし**のモダンな AI 東洋命理・占術ワークスペースです。
 
 広告が多く雑然とした従来の占いサイトのあり方を見直し、**端正なビジュアル設計、論理的な命盤推算、そして最新の大規模言語モデル**を組み合わせた、静かで洗練されたデジタル鑑定環境を提供します。
 
 オンラインで試す：**[https://www.zhaoming.app](https://www.zhaoming.app)**
-
-<p align="center">
-  <a href="https://www.zhaoming.app">
-    <img src="../screenshots/ziwei-chart.png" alt="紫微斗数 4×4 中空環状命盤スクリーンショット" width="100%" />
-  </a>
-</p>
 
 ## 対応する命理・占術
 
@@ -31,6 +40,10 @@
 ## 鑑定結果スクリーンショット
 
 以下はすべて [zhaoming.app](https://www.zhaoming.app) の本番環境スクリーンショットです。クリックすると高解像度で表示できます。
+
+### 紫微斗数
+
+![紫微斗数 4×4 中空環状命盤](../screenshots/ziwei-chart.png)
 
 ### 四柱推命（八字）と AI 鑑定
 

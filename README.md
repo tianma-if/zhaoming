@@ -1,21 +1,30 @@
-# Zhaoming (照命)
+<p align="center">
+  <a href="https://www.zhaoming.app">
+    <img src="./docs/hero.png" alt="Zhaoming (照命) — Traditional Cosmology, Modern Interface" width="100%" />
+  </a>
+</p>
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-zhaoming.app-black)](https://www.zhaoming.app)
-[![License](https://img.shields.io/badge/License-AGPL_3.0-blue.svg)](./LICENSE)
+<p align="center">
+  <a href="https://www.zhaoming.app"><img src="https://img.shields.io/badge/Live_Demo-zhaoming.app-black" alt="Live Demo" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-AGPL_3.0-blue.svg" alt="License" /></a>
+</p>
 
-**English** · [简体中文](./docs/i18n/README.zh-CN.md) · [繁體中文](./docs/i18n/README.zh-TW.md) · [日本語](./docs/i18n/README.ja.md) · [한국어](./docs/i18n/README.ko.md) · [Español](./docs/i18n/README.es.md) · [Français](./docs/i18n/README.fr.md) · [Deutsch](./docs/i18n/README.de.md)
+<p align="center">
+  <strong>English</strong> ·
+  <a href="./docs/i18n/README.zh-CN.md">简体中文</a> ·
+  <a href="./docs/i18n/README.zh-TW.md">繁體中文</a> ·
+  <a href="./docs/i18n/README.ja.md">日本語</a> ·
+  <a href="./docs/i18n/README.ko.md">한국어</a> ·
+  <a href="./docs/i18n/README.es.md">Español</a> ·
+  <a href="./docs/i18n/README.fr.md">Français</a> ·
+  <a href="./docs/i18n/README.de.md">Deutsch</a>
+</p>
 
 `Zhaoming` is a **fully open-source, ad-free** modern AI workbench for traditional Chinese metaphysics charting and analysis.
 
 Designed to move past cluttered, ad-heavy, and superstitious fortune-telling websites, Zhaoming combines **restrained visual design, structured chart calculation, and modern large language models** into a clean digital workbench.
 
 Try it online: **[https://www.zhaoming.app](https://www.zhaoming.app)**
-
-<p align="center">
-  <a href="https://www.zhaoming.app">
-    <img src="./docs/screenshots/ziwei-chart.png" alt="Zi Wei Dou Shu 4×4 hollow ring chart screenshot" width="100%" />
-  </a>
-</p>
 
 ## Supported Systems
 
@@ -31,6 +40,10 @@ Charting and calculation across six traditional systems, all paired with real-ti
 ## Live Screenshots
 
 All screenshots below are captured from [zhaoming.app](https://www.zhaoming.app). Click any image to view full resolution.
+
+### Zi Wei Dou Shu
+
+![Zi Wei Dou Shu 4×4 Hollow Ring Chart](./docs/screenshots/ziwei-chart.png)
 
 ### Bazi Chart & AI Reading
 

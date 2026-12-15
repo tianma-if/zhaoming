@@ -1,21 +1,30 @@
-# Zhaoming (照命)
+<p align="center">
+  <a href="https://www.zhaoming.app">
+    <img src="../hero.png" alt="Zhaoming (照命) — Cosmología tradicional, interfaz moderna" width="100%" />
+  </a>
+</p>
 
-[![Demo en vivo](https://img.shields.io/badge/Demo_en_vivo-zhaoming.app-black)](https://www.zhaoming.app)
-[![License](https://img.shields.io/badge/License-AGPL_3.0-blue.svg)](../../LICENSE)
+<p align="center">
+  <a href="https://www.zhaoming.app"><img src="https://img.shields.io/badge/Demo_en_vivo-zhaoming.app-black" alt="Demo en vivo" /></a>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/License-AGPL_3.0-blue.svg" alt="License" /></a>
+</p>
 
-[English](../../README.md) · [简体中文](./README.zh-CN.md) · [繁體中文](./README.zh-TW.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · **Español** · [Français](./README.fr.md) · [Deutsch](./README.de.md)
+<p align="center">
+  <a href="../../README.md">English</a> ·
+  <a href="./README.zh-CN.md">简体中文</a> ·
+  <a href="./README.zh-TW.md">繁體中文</a> ·
+  <a href="./README.ja.md">日本語</a> ·
+  <a href="./README.ko.md">한국어</a> ·
+  <strong>Español</strong> ·
+  <a href="./README.fr.md">Français</a> ·
+  <a href="./README.de.md">Deutsch</a>
+</p>
 
 `Zhaoming` es un entorno moderno con IA, **100 % de código abierto y sin anuncios**, para el cálculo y análisis de la metafísica tradicional china.
 
 Creado como alternativa a los sitios de adivinación saturados de anuncios y superstición, Zhaoming combina **un diseño visual sobrio, cálculos estructurados y modelos de lenguaje modernos** en un espacio de trabajo limpio.
 
 Pruébalo en línea: **[https://www.zhaoming.app](https://www.zhaoming.app)**
-
-<p align="center">
-  <a href="https://www.zhaoming.app">
-    <img src="../screenshots/ziwei-chart.png" alt="Captura de carta circular 4×4 de Zi Wei Dou Shu" width="100%" />
-  </a>
-</p>
 
 ## Sistemas compatibles
 
@@ -31,6 +40,10 @@ Cálculo y trazado de cartas para seis sistemas tradicionales, todos integrados 
 ## Capturas en vivo
 
 Todas las capturas corresponden al entorno real de [zhaoming.app](https://www.zhaoming.app). Haz clic en cualquier imagen para verla en alta resolución.
+
+### Zi Wei Dou Shu
+
+![Carta circular 4×4 de Zi Wei Dou Shu](../screenshots/ziwei-chart.png)
 
 ### Carta BaZi y lectura con IA
 

@@ -1,21 +1,30 @@
-# 照命
+<p align="center">
+  <a href="https://www.zhaoming.app">
+    <img src="../hero-zh.png" alt="照命 (Zhaoming) — 传统命理，现代界面" width="100%" />
+  </a>
+</p>
 
-[![在线体验](https://img.shields.io/badge/在线体验-zhaoming.app-black)](https://www.zhaoming.app)
-[![License](https://img.shields.io/badge/License-AGPL_3.0-blue.svg)](../../LICENSE)
+<p align="center">
+  <a href="https://www.zhaoming.app"><img src="https://img.shields.io/badge/在线体验-zhaoming.app-black" alt="在线体验" /></a>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/License-AGPL_3.0-blue.svg" alt="License" /></a>
+</p>
 
-[English](../../README.md) · **简体中文** · [繁體中文](./README.zh-TW.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md)
+<p align="center">
+  <a href="../../README.md">English</a> ·
+  <strong>简体中文</strong> ·
+  <a href="./README.zh-TW.md">繁體中文</a> ·
+  <a href="./README.ja.md">日本語</a> ·
+  <a href="./README.ko.md">한국어</a> ·
+  <a href="./README.es.md">Español</a> ·
+  <a href="./README.fr.md">Français</a> ·
+  <a href="./README.de.md">Deutsch</a>
+</p>
 
 `照命` 是一个**纯开源、无广告**的现代化 AI 传统命理排盘与分析系统。
 
 我们致力于打破传统算命网站充斥广告、页面嘈杂且带有迷信色彩的现状，用**克制的视觉语言、理性的数据推演与现代大模型**，提供一个干净、现代的数字命理工作台。
 
 在线访问：**[https://www.zhaoming.app](https://www.zhaoming.app)**
-
-<p align="center">
-  <a href="https://www.zhaoming.app">
-    <img src="../screenshots/ziwei-chart.png" alt="紫微斗数 4×4 中空环形星盘实拍" width="100%" />
-  </a>
-</p>
 
 ## 支持的命理门类
 
@@ -31,6 +40,10 @@
 ## 测算结果实拍
 
 以下截图均来自 [zhaoming.app](https://www.zhaoming.app) 线上环境，点击图片可查看高清原图。
+
+### 紫微斗数
+
+![紫微斗数 4×4 中空环形星盘](../screenshots/ziwei-chart.png)
 
 ### 八字排盘与 AI 解读
 

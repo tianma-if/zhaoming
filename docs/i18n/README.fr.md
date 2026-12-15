@@ -1,21 +1,30 @@
-# Zhaoming (照命)
+<p align="center">
+  <a href="https://www.zhaoming.app">
+    <img src="../hero.png" alt="Zhaoming (照命) — Cosmologie traditionnelle, interface moderne" width="100%" />
+  </a>
+</p>
 
-[![Démo en ligne](https://img.shields.io/badge/Démo_en_ligne-zhaoming.app-black)](https://www.zhaoming.app)
-[![License](https://img.shields.io/badge/License-AGPL_3.0-blue.svg)](../../LICENSE)
+<p align="center">
+  <a href="https://www.zhaoming.app"><img src="https://img.shields.io/badge/Démo_en_ligne-zhaoming.app-black" alt="Démo en ligne" /></a>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/License-AGPL_3.0-blue.svg" alt="License" /></a>
+</p>
 
-[English](../../README.md) · [简体中文](./README.zh-CN.md) · [繁體中文](./README.zh-TW.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [Español](./README.es.md) · **Français** · [Deutsch](./README.de.md)
+<p align="center">
+  <a href="../../README.md">English</a> ·
+  <a href="./README.zh-CN.md">简体中文</a> ·
+  <a href="./README.zh-TW.md">繁體中文</a> ·
+  <a href="./README.ja.md">日本語</a> ·
+  <a href="./README.ko.md">한국어</a> ·
+  <a href="./README.es.md">Español</a> ·
+  <strong>Français</strong> ·
+  <a href="./README.de.md">Deutsch</a>
+</p>
 
 `Zhaoming` est un atelier moderne d'IA, **100 % open source et sans publicité**, dédié au calcul et à l'analyse des arts divinatoires et de la métaphysique traditionnelle chinoise.
 
 Conçu pour rompre avec les sites de voyance surchargés de publicités et de superstition, Zhaoming associe **une interface sobre, des calculs rigoureux et des grands modèles de langage modernes** au sein d'un espace de travail épuré.
 
 Essayer en ligne : **[https://www.zhaoming.app](https://www.zhaoming.app)**
-
-<p align="center">
-  <a href="https://www.zhaoming.app">
-    <img src="../screenshots/ziwei-chart.png" alt="Capture du thème circulaire 4×4 Zi Wei Dou Shu" width="100%" />
-  </a>
-</p>
 
 ## Systèmes pris en charge
 
@@ -31,6 +40,10 @@ Calcul de thèmes et tirages pour six disciplines traditionnelles, tous accompag
 ## Aperçus en production
 
 Toutes les captures ci-dessous proviennent de [zhaoming.app](https://www.zhaoming.app). Cliquez sur une image pour l'afficher en haute résolution.
+
+### Zi Wei Dou Shu
+
+![Thème circulaire 4×4 Zi Wei Dou Shu](../screenshots/ziwei-chart.png)
 
 ### Thème BaZi & Interprétation IA
 

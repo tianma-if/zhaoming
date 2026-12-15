@@ -1,21 +1,30 @@
-# Zhaoming (照命)
+<p align="center">
+  <a href="https://www.zhaoming.app">
+    <img src="../hero.png" alt="Zhaoming (照命) — Traditionelle Kosmologie, moderne Oberfläche" width="100%" />
+  </a>
+</p>
 
-[![Live-Demo](https://img.shields.io/badge/Live--Demo-zhaoming.app-black)](https://www.zhaoming.app)
-[![License](https://img.shields.io/badge/License-AGPL_3.0-blue.svg)](../../LICENSE)
+<p align="center">
+  <a href="https://www.zhaoming.app"><img src="https://img.shields.io/badge/Live--Demo-zhaoming.app-black" alt="Live-Demo" /></a>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/License-AGPL_3.0-blue.svg" alt="License" /></a>
+</p>
 
-[English](../../README.md) · [简体中文](./README.zh-CN.md) · [繁體中文](./README.zh-TW.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [Español](./README.es.md) · [Français](./README.fr.md) · **Deutsch**
+<p align="center">
+  <a href="../../README.md">English</a> ·
+  <a href="./README.zh-CN.md">简体中文</a> ·
+  <a href="./README.zh-TW.md">繁體中文</a> ·
+  <a href="./README.ja.md">日本語</a> ·
+  <a href="./README.ko.md">한국어</a> ·
+  <a href="./README.es.md">Español</a> ·
+  <a href="./README.fr.md">Français</a> ·
+  <strong>Deutsch</strong>
+</p>
 
 `Zhaoming` ist eine **vollständig quelloffene, werbefreie** moderne KI-Arbeitsumgebung für traditionelle chinesische Metaphysik, Horoskop-Berechnung und Analyse.
 
 Anstelle überladener, werbelastiger Wahrsage-Websites verbindet Zhaoming **ein reduziertes visuelles Design, strukturierte Berechnungen und moderne Sprachmodelle** zu einem ruhigen digitalen Arbeitsplatz.
 
 Online testen: **[https://www.zhaoming.app](https://www.zhaoming.app)**
-
-<p align="center">
-  <a href="https://www.zhaoming.app">
-    <img src="../screenshots/ziwei-chart.png" alt="Screenshot des 4×4-Ringdiagramms für Zi Wei Dou Shu" width="100%" />
-  </a>
-</p>
 
 ## Unterstützte Systeme
 
@@ -31,6 +40,10 @@ Diagrammberechnung und Auswertung für sechs traditionelle Systeme, jeweils mit 
 ## Live-Screenshots
 
 Alle folgenden Screenshots stammen direkt aus der Live-Umgebung unter [zhaoming.app](https://www.zhaoming.app). Zum Vergrößern einfach anklicken.
+
+### Zi Wei Dou Shu
+
+![Zi Wei Dou Shu 4×4-Ringdiagramm](../screenshots/ziwei-chart.png)
 
 ### BaZi-Diagramm & KI-Deutung
 
